@@ -54,7 +54,7 @@ jobs:
         sudo -E apt-get clean
     - name: Clone source code
       env: 
-        REPO_URL: https://git.openwrt.org/openwrt/openwrt.git
+        REPO_URL: https://github.com/pizi-me/op.git
         REPO_BRANCH: v25.12.7
       run: |
         git clone $REPO_URL -b $REPO_BRANCH
